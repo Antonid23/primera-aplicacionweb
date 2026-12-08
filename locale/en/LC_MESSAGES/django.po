@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DevCblue 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 08:47-0600\n"
+"POT-Creation-Date: 2026-12-08 09:50-0600\n"
 "PO-Revision-Date: 2026-12-08 09:00-0600\n"
 "Last-Translator: DevCblue\n"
 "Language-Team: English\n"
@@ -14,18 +14,25 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#: .\principal\templates\principal\acerca.html:8
 msgid "Acerca de | DevCblue"
 msgstr "About | DevCblue"
 
+#: .\principal\templates\principal\acerca.html:13
+#: .\principal\templates\principal\index.html:13
 msgid "Inicio"
 msgstr "Home"
 
+#: .\principal\templates\principal\acerca.html:14
+#: .\principal\templates\principal\index.html:14
 msgid "Acerca de"
 msgstr "About"
 
+#: .\principal\templates\principal\acerca.html:33
 msgid "Acerca de nuestra aplicación"
 msgstr "About our application"
 
+#: .\principal\templates\principal\acerca.html:37
 msgid ""
 "Esta página forma parte de nuestra primera aplicación web desarrollada con "
 "Django y Python."
@@ -33,24 +40,31 @@ msgstr ""
 "This page is part of our first web application developed with Django and "
 "Python."
 
+#: .\principal\templates\principal\acerca.html:38
 msgid ""
 "Estamos aprendiendo a trabajar con vistas, URLs, plantillas HTML y archivos "
 "estáticos."
 msgstr ""
 "We are learning to work with views, URLs, HTML templates, and static files."
 
+#: .\principal\templates\principal\acerca.html:42
+#: .\principal\templates\principal\index.html:44
 msgid "© 2026 DevCblue. Todos los derechos reservados."
 msgstr "© 2026 DevCblue. All rights reserved."
 
+#: .\principal\templates\principal\index.html:8
 msgid "DevCblue | Plataforma Web"
 msgstr "DevCblue | Web Platform"
 
+#: .\principal\templates\principal\index.html:34
 msgid "Bienvenido a nuestra plataforma web"
 msgstr "Welcome to our web platform"
 
+#: .\principal\templates\principal\index.html:38
 msgid "Construyendo soluciones digitales"
 msgstr "Building digital solutions"
 
+#: .\principal\templates\principal\index.html:39
 msgid ""
 "DevCblue es nuestro proyecto de desarrollo web, construido con Python, "
 "Django y PostgreSQL."
@@ -58,6 +72,7 @@ msgstr ""
 "DevCblue is our web development project, built with Python, Django, and "
 "PostgreSQL."
 
+#: .\principal\templates\principal\index.html:40
 msgid ""
 "Estamos trabajando para ofrecer una experiencia web funcional, moderna y "
 "accesible."
