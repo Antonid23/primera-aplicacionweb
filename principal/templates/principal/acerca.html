@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acerca de | Mi primera aplicación web</title>
+    <link rel="stylesheet" href="{% static 'principal/css/estilos.css' %}">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="{% url 'inicio' %}">Inicio</a>
+        <a href="{% url 'acerca' %}">Acerca de</a>
+    </nav>
+
+    <div class="contenedor">
+        <h1>Acerca de nuestra aplicación</h1>
+        <p>Esta página forma parte de nuestra primera aplicación web desarrollada con Django y Python.</p>
+        <p>Estamos aprendiendo a trabajar con vistas, URLs, plantillas HTML y archivos estáticos.</p>
+    </div>
+</body>
+</html>
