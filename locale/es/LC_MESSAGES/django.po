@@ -1,0 +1,78 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 08:46-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
+"1 : 2;\n"
+#: .\principal\templates\principal\acerca.html:8
+msgid "Acerca de | DevCblue"
+msgstr ""
+
+#: .\principal\templates\principal\acerca.html:13
+#: .\principal\templates\principal\index.html:13
+msgid "Inicio"
+msgstr ""
+
+#: .\principal\templates\principal\acerca.html:14
+#: .\principal\templates\principal\index.html:14
+msgid "Acerca de"
+msgstr ""
+
+#: .\principal\templates\principal\acerca.html:33
+msgid "Acerca de nuestra aplicación"
+msgstr ""
+
+#: .\principal\templates\principal\acerca.html:37
+msgid ""
+"Esta página forma parte de nuestra primera aplicación web desarrollada con "
+"Django y Python."
+msgstr ""
+
+#: .\principal\templates\principal\acerca.html:38
+msgid ""
+"Estamos aprendiendo a trabajar con vistas, URLs, plantillas HTML y archivos "
+"estáticos."
+msgstr ""
+
+#: .\principal\templates\principal\acerca.html:42
+#: .\principal\templates\principal\index.html:44
+msgid "© 2026 DevCblue. Todos los derechos reservados."
+msgstr ""
+
+#: .\principal\templates\principal\index.html:8
+msgid "DevCblue | Plataforma Web"
+msgstr ""
+
+#: .\principal\templates\principal\index.html:34
+msgid "Bienvenido a nuestra plataforma web"
+msgstr ""
+
+#: .\principal\templates\principal\index.html:38
+msgid "Construyendo soluciones digitales"
+msgstr ""
+
+#: .\principal\templates\principal\index.html:39
+msgid ""
+"DevCblue es nuestro proyecto de desarrollo web, construido con Python, "
+"Django y PostgreSQL."
+msgstr ""
+
+#: .\principal\templates\principal\index.html:40
+msgid ""
+"Estamos trabajando para ofrecer una experiencia web funcional, moderna y "
+"accesible."
+msgstr ""
